@@ -156,33 +156,3 @@ Integracja między aplikacjami:
     Desktop: odświeżanie co X sekund lub przyciskiem „Odśwież”
     
     API odpowiada zawierając aktualną wersję danych
-
-Przypadki użycia:
-
-  UC1 – Użytkownik dodaje zadanie:
-  
-    Użytkownik otwiera aplikację (mobile lub desktop).
-    
-    Po kliknięciu dodania zadania wyświetlany jest formularz „Dodaj zadanie”.
-    
-    Dane trafiają do API (POST /api/tasks).
-    
-    API zapisuje je.
-    
-    Aplikacje pobierają nową listę zadań.
-    
-  UC2 – Użytkownik zmienia status zadania
-
-    Użytkownik klika „Zrobione”:
-
-    Zmiana jest wyslana do API
-    
-    API zapisuje zmianę.
-    
-    Pozostałe aplikacje widzą aktualny status.
-    
-  UC3 – Użytkownik filtruje zadania:
-  
-    Desktop: filtrowanie po kolumnach.
-    
-    Mobile: dropdowny.
