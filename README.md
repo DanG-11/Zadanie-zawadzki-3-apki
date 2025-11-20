@@ -244,6 +244,18 @@ System komentarzy pod zadaniami
 
 Upload plików do zadań (API + dysk Azure / AWS / lokalny)
 
+10. Typy użytkowników w systemie:
+
+Student – podstawowy użytkownik, realizuje zadania.
+
+Parent – rodzic, ma podgląd zadań swoich dzieci.
+
+Teacher – nauczyciel, tworzy i przypisuje zadania uczniom.
+
+ClassTutor – wychowawca, zarządza całą klasą i zadaniami uczniów.
+
+Admin – administrator, pełna kontrola nad systemem.
+
 Jeśli chcesz, mogę przygotować:
 ✅ pełny diagram ERD dla bazy EF
 ✅ schemat API OpenAPI/Swagger
