@@ -7,9 +7,9 @@ Cel systemu:
   
   API Webowe – centralny magazyn danych (Entity Framework, REST),
   
-  Aplikacja mobilna – podgląd i edycja zadań z poziomu smartfona,
+  Aplikacja mobilna – podgląd i edycja zadań z poziomu smartfona (Win Forms),
   
-  Aplikacja desktopowa – podgląd i edycja zadań z poziomu komputera.
+  Aplikacja desktopowa – podgląd i edycja zadań z poziomu komputera (Win Forms).
   
   Komunikacja odbywa się poprzez HTTP/HTTPS.
 
